@@ -1,0 +1,4 @@
+FROM nginx:latest
+EXPOSE 80
+COPY dd /var/www/html
+CMD ["nginx","-g","daemon off;"]
