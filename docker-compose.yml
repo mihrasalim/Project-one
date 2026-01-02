@@ -1,0 +1,16 @@
+version: "3.8"
+
+services:
+  nginx:
+    image: yekqpapp4q/test
+    ports:
+    - "4432:80"
+    volumes:
+    - ./html:/usr/share/nginx/html
+    networks:
+    - net1
+volumes:
+  hosting_data:
+networks:
+  net1:
+
